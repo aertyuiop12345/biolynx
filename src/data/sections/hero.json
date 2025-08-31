@@ -1,0 +1,18 @@
+{
+    "video": "/video/stvideo.mp4",
+    "title": {
+        "text": "BIOLYNX & TIC BÉNIN",
+        "icon": "/images/title_icon.svg"
+    },
+    "subtitle": "Votre partenaire de confiance pour les équipements médicaux au Bénin",
+    "description": "Depuis 2014, nous distribuons des équipements et consommables de qualité aux infrastructures hospitalières sur tout le territoire national et dans toute la sous-région.",
+    "button": {
+        "label": "Découvrir nos services",
+        "link": "/"
+    },
+    "features": [
+        "Distribution d'équipements médicaux",
+        "Installation et maintenance",
+        "Production d'oxygène médical"
+    ]
+}

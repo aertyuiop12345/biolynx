@@ -1,0 +1,30 @@
+{
+    "title": "Qui Sommes-Nous ?<br/>Une expertise reconnue<br/>depuis 2014",
+    "subtitle": "BIOLYNX & TIC BÉNIN",
+    "number": {
+        "value": "10",
+        "label": "Années d'expérience au service de la santé"
+    },
+    "items": [
+        {
+            "title": "Notre Histoire",
+            "text": "BIOLYNX & TIC BENIN est une société à responsabilités limitées installée au Bénin depuis <strong>2014</strong>. Elle a pour mission principale de distribuer des équipements et consommables de qualité aux infrastructures hospitalières sur tout le territoire national et dans toute la sous-région."
+        },
+        {
+            "title": "Notre Mission",
+            "text": "Notre leitmotiv est <strong>la santé et le développement durable</strong>. Nous nous engageons à fournir des solutions médicales de qualité pour améliorer les soins de santé au Bénin et en Afrique."
+        },
+        {
+            "title": "Notre Vision",
+            "text": "Rendre disponible les meilleures infrastructures et technologies médicales au Bénin et en Afrique de façon durable."
+        },
+        {
+            "title": "Nos Valeurs",
+            "text": "• Des partenariats internationaux avec des leaders mondiaux<br/>• Des solutions complètes et intégrées de la conception à l'exécution<br/>• L'innovation au service de la santé<br/>• La proximité et l'écoute des décideurs et patients",
+            "button": {
+                "label": "Découvrir nos services",
+                "link": "/"
+            }
+        }
+    ]
+}

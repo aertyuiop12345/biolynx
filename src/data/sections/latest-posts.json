@@ -1,0 +1,9 @@
+{
+    "subtitle": "Notre Blog",
+    "title": "Restez informé sur les dernières actualités",
+    "button": {
+        "label": "Voir tous les articles",
+        "link": "/"
+    },
+    "numOfItems": 3
+}

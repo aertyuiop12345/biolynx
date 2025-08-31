@@ -1,0 +1,9 @@
+{
+    "subtitle": "Nos réalisations",
+    "title": "Showcase",
+    "button": {
+        "label": "Voir plus",
+        "link": "/"
+    },
+    "numOfItems": 5
+}

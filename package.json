@@ -1,0 +1,30 @@
+{
+  "name": "onovo-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "formik": "^2.4.6",
+    "gray-matter": "^4.0.3",
+    "isotope-layout": "^3.0.6",
+    "next": "15.5.2",
+    "react": "19.1.1",
+    "react-bootstrap": "^2.10.10",
+    "react-countup": "^6.5.3",
+    "react-dom": "19.1.1",
+    "react-modal-video": "^2.0.2",
+    "react-share": "^5.2.2",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1",
+    "sass": "^1.91.0",
+    "scroll-out": "^2.2.12",
+    "splitting": "^1.1.0",
+    "swiper": "11.2.10"
+  }
+}

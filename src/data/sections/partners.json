@@ -1,0 +1,54 @@
+{
+    "subtitle": "Nos Partenaires Internationaux",
+    "title": "Des Collaborations avec les <br/>Leaders Mondiaux du Secteur Médical",
+    "items": [
+        {
+            "link": "https://www.philips.com/healthcare",
+            "label": "Visiter le site",
+            "image": "/images/partner-philips-healthcare.png",
+            "name": "Philips Healthcare"
+        },
+        {
+            "link": "https://www.siemens-healthineers.com",
+            "label": "Visiter le site", 
+            "image": "/images/partner-siemens-healthineers.png",
+            "name": "Siemens Healthineers"
+        },
+        {
+            "link": "https://www.gehealthcare.com",
+            "label": "Visiter le site",
+            "image": "/images/partner-ge-healthcare.png",
+            "name": "GE Healthcare"
+        },
+        {
+            "link": "https://www.medtronic.com",
+            "label": "Visiter le site",
+            "image": "/images/partner-medtronic.png",
+            "name": "Medtronic"
+        },
+        {
+            "link": "https://www.draeger.com",
+            "label": "Visiter le site",
+            "image": "/images/partner-draeger.png",
+            "name": "Dräger Medical"
+        },
+        {
+            "link": "https://www.mindray.com",
+            "label": "Visiter le site",
+            "image": "/images/partner-mindray.png",
+            "name": "Mindray"
+        },
+        {
+            "link": "https://www.fresenius-kabi.com",
+            "label": "Visiter le site",
+            "image": "/images/partner-fresenius-kabi.png",
+            "name": "Fresenius Kabi"
+        },
+        {
+            "link": "https://www.bd.com",
+            "label": "Visiter le site",
+            "image": "/images/partner-bd-medical.png",
+            "name": "BD Medical"
+        }
+    ]
+}

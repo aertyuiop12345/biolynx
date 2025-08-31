@@ -1,0 +1,34 @@
+{
+    "items": [
+        {
+            "image": "/images/serv-icon1.png",
+            "title": "Dispositifs Médicaux",
+            "text": "Importation et distribution de dispositifs médicaux de qualité internationale pour équiper les infrastructures hospitalières.",
+            "link": "/services/dispositifs-medicaux"
+        },
+        {
+            "image": "/images/serv-icon2.png",
+            "title": "Installation & Maintenance",
+            "text": "Installation et maintenance professionnelle des dispositifs médicaux avec formation du personnel technique.",
+            "link": "/services/installation-maintenance"
+        },
+        {
+            "image": "/images/serv-icon3.png",
+            "title": "Construction Hospitalière",
+            "text": "Construction et équipement complet des hôpitaux avec des solutions intégrées de la conception à l'exécution.",
+            "link": "/services/construction-hospitaliere"
+        },
+        {
+            "image": "/images/serv-icon4.png",
+            "title": "Oxygène Médical",
+            "text": "Production locale d'oxygène médical de haute pureté pour répondre aux besoins des établissements de santé.",
+            "link": "/services/oxygene-medical"
+        },
+        {
+            "image": "/images/serv-icon5.png",
+            "title": "Fluides Médicaux",
+            "text": "Installation et maintenance des réseaux de distribution de fluides médicaux dans les infrastructures hospitalières.",
+            "link": "/services/fluides-medicaux"
+        }
+    ]
+}

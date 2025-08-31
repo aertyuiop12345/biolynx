@@ -1,0 +1,24 @@
+{
+    "items": [
+        {
+            "value": "10",
+            "label": "Années d'Expérience",
+            "after": "+"
+        },
+        {
+            "value": "50",
+            "label": "Projets Réalisés",
+            "after": "+"
+        },
+        {
+            "value": "15",
+            "label": "Partenaires Internationaux",
+            "after": "+"
+        },
+        {
+            "value": "100",
+            "label": "Satisfaction Client",
+            "after": "%"
+        }
+    ]
+}

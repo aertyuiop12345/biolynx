@@ -1,0 +1,30 @@
+{
+    "title": "Besoin d'équipements <br/><strong>médicaux ?</strong>",
+    "subtitle": "Demander un devis d'équipement médical",
+    "text": "<a href=\"mailto:contact@biolynx-benin.com\" target=\"_blank\">contact@biolynx-benin.com</a><p>Cotonou, Bénin<br />Votre partenaire de confiance pour les équipements médicaux</p>",
+    "bg_video": "/video/stvideo2.gif",
+    "bg_image": "/images/cta-bg-1.jpg",
+    "bg_image2": "/images/cta-circle2.png",
+    "social": [
+        {
+            "link": "https://facebook.com/",
+            "icon": "fab fa-facebook-f",
+            "title": "Facebook"
+        },
+        {
+            "link": "https://instagram.com/",
+            "icon": "fab fa-instagram",
+            "title": "Instagram"
+        },
+        {
+            "link": "https://twitter.com/",
+            "icon": "fab fa-twitter",
+            "title": "Twitter"
+        },
+        {
+            "link": "https://linkedin.com/",
+            "icon": "fab fa-linkedin-in",
+            "title": "LinkedIn"
+        }
+    ]
+}

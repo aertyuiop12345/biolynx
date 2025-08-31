@@ -1,0 +1,20 @@
+{
+    "items": [
+        {
+            "label": "- Distribution d'équipements médicaux",
+            "link": "/"
+        },
+        {
+            "label": "- Installation et maintenance",
+            "link": "/"
+        },
+        {
+            "label": "- Production d'oxygène médical",
+            "link": "/"
+        },
+        {
+            "label": "- Livraison et maintenance",
+            "link": "/"
+        }
+    ]
+}

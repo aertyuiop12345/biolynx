@@ -1,0 +1,130 @@
+{
+    "settings": {
+        "siteName": "BIOLYNX & TIC BÉNIN - Équipements Médicaux",
+        "preloader": true,
+        "formspreeURL": "https://formspree.io/f/your_api_key",
+        "portfolio": {
+            "categories": [
+                {
+                    "label": "Marketing",
+                    "slug": "marketing"
+                },
+                {
+                    "label": "Interactive",
+                    "slug": "interactive"
+                },
+                {
+                    "label": "Design",
+                    "slug": "design"
+                },
+                {
+                    "label": "Branding",
+                    "slug": "branding"
+                }
+            ]
+        }
+    },
+    "header": {
+        "logo": {
+            "image": "/images/logo-black.png",
+            "image_white": "/images/logo-main.png",
+            "alt": "logo"
+        },
+        "menu": [
+            {
+                "label": "Acceuil",
+                "link": "/",
+                "children": []
+            },
+            {
+                "label": "A propos",
+                "link": "/",
+                "children": []
+            },
+            {
+                "label": "L'équipe",
+                "link": "/",
+                "children": []
+            },
+            {
+                "label": "Nos produits",
+                "link": "/",
+                "children": []
+            },
+            {
+                "label": "Nos services",
+                "link": "/",
+                "children": []
+            },
+            {
+                "label": "Contact",
+                "link": "/",
+                "children": []
+            }
+        ],
+        "button": {
+            "label": "Passer une commande",
+            "link": "/"
+        },
+        "button2": {
+            "label": "Start a Project",
+            "link": "/contact"
+        }
+    },
+    "footer": {
+        "logo": {
+            "image": "/images/logo-black.png",
+            "alt": "logo"
+        },
+        "gallery": [
+            {
+                "image": "/images/post5-1024x683.jpg",
+                "title": "image",
+                "alt": "image"
+            },
+            {
+                "image": "/images/post4-1024x683.jpg",
+                "title": "image",
+                "alt": "image"
+            },
+            {
+                "image": "/images/post3-1024x683.jpg",
+                "title": "image",
+                "alt": "image"
+            },
+            {
+                "image": "/images/post4-1024x683.jpg",
+                "title": "image",
+                "alt": "image"
+            },
+            {
+                "image": "/images/post1-1024x683.jpg",
+                "title": "image",
+                "alt": "image"
+            },
+            {
+                "image": "/images/post6-1024x683.jpg",
+                "title": "image",
+                "alt": "image"
+            }
+        ],
+        "copy": "© 2025 BIOLYNX & TIC BÉNIN. Tous droits réservés."
+    },
+    "social": [
+        {
+            "link": "https://facebook.com",
+            "icon": "fab fa-facebook",
+            "title": "Facebook"
+        },
+        {
+            "link": "https://twitter.com",
+            "icon": "fab fa-twitter",
+            "title": "Twitter"
+        },
+        {
+            "link": "https://linkedin.com",
+            "icon": "fab fa-linkedin",
+            "title": "Linkedin"
+        }
+    ]
+}
