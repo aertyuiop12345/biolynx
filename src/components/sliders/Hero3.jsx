@@ -1,5 +1,6 @@
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Autoplay } from 'swiper/modules';
 
 import Data from '@data/sliders/hero-3';
 import Link from "next/link";
@@ -16,6 +17,7 @@ const Hero3Slider = ( { projects } ) => {
                 <div className="onovo-hero-carousel">
                     <Swiper
                         {...sliderProps.hero3Slider}
+                        modules={[Navigation, Autoplay]}
                         className="swiper-container js-hero-carousel"
                     >
                         {projects.slice(0, Data.numOfItems).map((item, key) => (

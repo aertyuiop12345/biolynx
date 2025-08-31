@@ -77,7 +77,7 @@ const ProjectDetail = ( props ) => {
 							{/* Project Info */}
 							<div className="onovo-project-info onovo-text-white text-uppercase">
 								<ul>
-                  {typeof postData.details != "undefined" &&
+                  {typeof postData.details != "undefined" && postData.details.items &&
                   <>
                     {postData.details.items.map((item, key) => (
                     <li key={`details-item-${key}`}>
@@ -154,7 +154,25 @@ const ProjectDetail = ( props ) => {
 						</div>
 					</div>
           
-          {typeof postData.gallery != "undefined" &&
+          {typeof postData.gallery != "undefined" && Array.isArray(postData.gallery) &&
+          <>
+					{/* Gallery items */}
+					<div className="row gap-row gallery-items onovo-custom-gallery">
+
+            {postData.gallery.map((image, key) => (
+						<div key={`gallery-item-${key}`} className="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+							<div className="gallery-item">
+								<a href={image} className="mfp-image">
+									<img src={image} alt={`Gallery image ${key + 1}`} />
+								</a>
+							</div>
+						</div>
+            ))}
+
+					</div>
+          </>
+          }
+          {typeof postData.gallery != "undefined" && postData.gallery.items &&
           <>
 					{/* Gallery items */}
 					<div className="row gap-row gallery-items onovo-custom-gallery">

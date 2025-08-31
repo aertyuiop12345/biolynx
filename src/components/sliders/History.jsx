@@ -1,5 +1,6 @@
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Navigation } from 'swiper/modules';
 import Link from "next/link";
 import Data from '@data/sliders/history';
 
@@ -40,6 +41,7 @@ const HistorySlider = () => {
                 <div className="onovo-history-slider">
                     <Swiper
                         {...sliderProps.historySlider}
+                        modules={[Pagination, Navigation]}
                         className="swiper-container js-history-slider"
                     >
                         <div className="swiper-wrapper">

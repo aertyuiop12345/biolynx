@@ -1,4 +1,5 @@
-import SwiperCore, {
+import { Swiper } from 'swiper';
+import { 
   A11y,
   Autoplay,
   EffectCreative,
@@ -13,25 +14,7 @@ import SwiperCore, {
   Scrollbar,
   Thumbs,
   Virtual,
-} from "swiper";
-
-SwiperCore.use([
-  Mousewheel,
-  Pagination,
-  Navigation,
-  EffectFade,
-  Autoplay,
-  Grid,
-  EffectCreative,
-  Virtual,
-  Pagination,
-  HashNavigation,
-  History,
-  Thumbs,
-  Scrollbar,
-  Keyboard,
-  A11y,
-]);
+} from 'swiper/modules';
 
 import "swiper/css";
 import "swiper/css/navigation";

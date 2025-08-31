@@ -1,5 +1,13 @@
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { 
+  Mousewheel,
+  Pagination,
+  Navigation,
+  EffectFade,
+  Autoplay,
+  Parallax
+} from 'swiper/modules';
 
 import Data from '@data/sliders/hero-4';
 import Link from "next/link";
@@ -12,6 +20,7 @@ const Hero4Slider = () => {
             
             <Swiper
                 {...sliderProps.hero4Slider}
+                modules={[Mousewheel, Pagination, Navigation, EffectFade, Autoplay, Parallax]}
                 className="swiper-container onovo-hero-parallax js-hero-parallax"
             >
                 {Data.items.map((item, key) => (

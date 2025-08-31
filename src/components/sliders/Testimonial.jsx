@@ -1,5 +1,6 @@
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { EffectFade, Navigation } from 'swiper/modules';
 
 import Data from '@data/sliders/testimonial';
 
@@ -44,6 +45,7 @@ const TestimonialSlider = () => {
                             <div className="onovo-reviews-carousel">
                                 <Swiper
                                     {...sliderProps.testimonialSlider}
+                                    modules={[EffectFade, Navigation]}
                                     className="swiper-container js-reviews-carousel"
                                 >
                                     {Data.items.map((item, key) => (

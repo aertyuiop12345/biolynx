@@ -1,5 +1,6 @@
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Navigation, Autoplay, Parallax } from 'swiper/modules';
 
 import Data from '@data/sliders/hero-2';
 import Link from "next/link";
@@ -13,6 +14,7 @@ const Hero2Slider = () => {
             {/* Hero swiper */}
             <Swiper
                 {...sliderProps.hero2Slider}
+                modules={[Pagination, Navigation, Autoplay, Parallax]}
                 className="swiper-container js-hero-slider"
             >
                 <div className="swiper-wrapper">

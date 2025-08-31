@@ -3,6 +3,7 @@ import Date from '@library/date';
 import Link from "next/link";
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { Pagination, Navigation, Autoplay } from 'swiper/modules';
 
 const LatestPostsSlider = ( { posts } ) => {
     return (
@@ -25,6 +26,7 @@ const LatestPostsSlider = ( { posts } ) => {
 					<div className="onovo-blog-carousel">
                         <Swiper
                             {...sliderProps.blogSlider}
+                            modules={[Pagination, Navigation, Autoplay]}
                             className="swiper-container js-blog-carousel"
                         >       
                             {posts.slice(0, Data.numOfItems).map((item, key) => (

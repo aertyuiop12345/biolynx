@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { sliderProps } from "@common/sliderProps";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay } from 'swiper/modules';
 
 const TickerSlider = () => {
   return (
@@ -14,6 +15,7 @@ const TickerSlider = () => {
             <div className="onovo-ticker-slider gap-top-90 gap-bottom-100">
                 <Swiper
                     {...sliderProps.tickerSlider}
+                    modules={[Autoplay]}
                     className="swiper-container js-ticker-slider"
                 >
                     {Data.items.map((item, key) => (
