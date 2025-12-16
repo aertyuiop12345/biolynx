@@ -13,7 +13,7 @@
     "formik": "^2.4.6",
     "gray-matter": "^4.0.3",
     "isotope-layout": "^3.0.6",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "react": "19.1.1",
     "react-bootstrap": "^2.10.10",
     "react-countup": "^6.5.3",
